@@ -8,13 +8,13 @@ FET バイアス測定器
 
  - [このプリント基板について](#このプリント基板について---about-this-pcb)
  - [ガーバーデータのダウンロード](#ガーバーデータのダウンロード---download-gerber-data)
+ - [回路図](#回路図---pcb-schematic)
+ - [レイアウト](#レイアウト---pcb-layout)
  - [部品リスト](#部品リスト---parts-list)
  - [便利なアイテム](#便利なアイテム---useful-items)
  - [回路定数の決め方](#回路定数の決め方---how-to-determine-circuit-constants)
  - [基板の製作手順](#基板の製作手順---how-to-make-a-board)
  - [使用例](#使用例---example-of-use)
- - [回路図](#回路図---pcb-schematic)
- - [レイアウト](#レイアウト---pcb-layout)
  - [開発環境](#開発環境---development-environment)
  - [ライセンスについて](#ライセンスについて---license)
 
@@ -57,6 +57,8 @@ R1 は電流値を測定するための抵抗なので高精度品か、ある�
 * 基板サイズ : W 100mm × H 100mm
 
 <a href="./docs/images/fet_bias_tester_layout.gif"><img src="./docs/images/fet_bias_tester_layout.gif" width="720" height="720"></a>
+
+&nbsp;
 
 ## 部品リスト - Parts list
 
