@@ -30,6 +30,15 @@ FET バイアス測定器
 
 &nbsp;
 
+【 測定用基板シリーズ 】  
+
+- [定電流ダイオード/定電圧ダイオード/FET 簡易測定器](https://github.com/suwasakix/simple_crd_zd_fet_tester)  
+- [トランジスタ hFE 簡易測定器](https://github.com/suwasakix/simple_hfe_tester)  
+- FET バイアス測定器  
+- [LED テスター](https://github.com/suwasakix/led_tester)  
+
+&nbsp;
+
 ## ガーバーデータのダウンロード - Download gerber data
 
 こちらのページから「fet_bias_tester-gerber.zip」のファイルをダウンロードしてください。  
@@ -56,7 +65,7 @@ R1 は電流値を測定するための抵抗なので高精度品か、ある�
 
 * 基板サイズ : W 100mm × H 100mm
 
-<a href="./docs/images/fet_bias_tester_layout.gif"><img src="./docs/images/fet_bias_tester_layout.gif" width="720" height="720"></a>
+<a href="./docs/images/fet_bias_tester_layout.gif"><img src="./docs/images/fet_bias_tester_layout.gif" width="720" height="400"></a>
 
 &nbsp;
 
